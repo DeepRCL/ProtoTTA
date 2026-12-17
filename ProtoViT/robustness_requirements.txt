@@ -1,0 +1,10 @@
+# Additional requirements for robustness testing with ImageNet-C style corruptions
+# Install these in addition to the main requirements.txt
+
+# Core corruption dependencies
+scikit-image>=0.19.0
+opencv-python>=4.5.0
+scipy>=1.7.0
+
+# For better progress visualization
+tqdm>=4.62.0

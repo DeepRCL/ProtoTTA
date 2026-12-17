@@ -1,0 +1,141 @@
+# -----------------------------------------------------------------------------
+# Public release scope
+# -----------------------------------------------------------------------------
+# Keep the ProtoTTA release focused on the main code paths only.
+EATA/
+SAR/
+memo/
+robustness/
+WildNLP/
+InfoDisent/
+
+# -----------------------------------------------------------------------------
+# Embedded/local repository metadata
+# -----------------------------------------------------------------------------
+**/.git
+
+# -----------------------------------------------------------------------------
+# Python / environments
+# -----------------------------------------------------------------------------
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+**/.mypy_cache/
+.hypothesis/
+.tox/
+.coverage
+.coverage.*
+.python-version
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+pip-log.txt
+
+# -----------------------------------------------------------------------------
+# Editor / OS noise
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# -----------------------------------------------------------------------------
+# Datasets, checkpoints, logs, and experiment outputs
+# -----------------------------------------------------------------------------
+logs/
+wandb/
+**/logs/
+**/datasets/
+**/Datasets/
+**/data/
+**/saved_models/
+**/log_folder/
+**/results/
+**/results-*/
+**/results_*/
+**/results*.json
+**/plots/
+**/plots-*/
+**/plots_*/
+**/output/
+**/output_*/
+**/output_cosine/
+**/output_view/
+**/corruption_visualizations*/
+**/*.pth
+**/*.pt
+**/*.ckpt
+**/*.npy
+**/*.npz
+**/*.tgz
+**/*.tar
+**/*.tar.gz
+**/*.zip
+**/*.rar
+**/*.backup
+*.out
+*.err
+*.log
+*.done
+
+# -----------------------------------------------------------------------------
+# Generated evaluation artifacts
+# -----------------------------------------------------------------------------
+ProtoViT/readme_stash/
+ProtoViT/ablation_studies/
+ProtoViT/ablation_studies_safe/
+ProtoViT/spatial_alignment_test/
+ProtoViT/results-v1/
+ProtoViT/results-vlm-old/
+ProtoViT/plots_v1/
+ProtoViT/summary_stats-v1.json
+ProtoViT/robustness_results*.json
+ProtoPFormer/robustness_results*.json
+
+# Large VLM exports contain duplicated inputs, reasoning boards, private target
+# manifests, and completion markers.  Keep the pipeline code, not its runs.
+ProtoPNetVLM/vlm_prototta_*/
+ProtoPNetVLM/**/images/
+ProtoPNetVLM/**/boards/
+ProtoPNetVLM/**/sealed_targets.json
+ProtoPNetVLM/**/public.json
+ProtoPNetVLM/**/export.progress.json
+ProtoPNetVLM/**/export.complete.json
+
+# Local sweep outputs and paper work products
+/lambda_sweep_analysis/
+/paper/
+/paper_sweep_results/
+/protocol_results*/
+/paper_tables*.tex
+/ProtoViT/paper.tex
+/scripts/
+
+# Internal transfer notes and cluster submitters contain host-specific paths.
+/ProtoPNetVLM/PROTOPNET_VLM_TRANSFER.md
+/ProtoPNetVLM/VLM_PROTOTTA_EVALUATION.md
+/ProtoPNetVLM/submit_vlm_prototta_scoring_only.sh
+/ProtoPNetVLM/protopnet_tta/VISUALIZATION_README.md
+
+# Cluster-specific launchers are intentionally local.  Reproduction commands
+# belong in the README and the portable Python entry points.
+slurm_*.sh
+**/slurm_*.sh
+**/*.sbatch
+**/submit_*local.sh
+
+# -----------------------------------------------------------------------------
+# Paper drafts / unrelated PDFs
+# -----------------------------------------------------------------------------
+/Files/
+*.pdf
+*.tex
+check_cuda.py
